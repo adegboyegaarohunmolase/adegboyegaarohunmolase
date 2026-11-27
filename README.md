@@ -4,7 +4,6 @@ Nigerian-born multidisciplinary artist and art historian based in Austin, Texas.
 
 - MFA in Art Studio, Southern Illinois University Edwardsville (2025)
 - Art History, University of Texas at Austin (2026–present), Graduate Fellow, Department of Art and Art History
-- Thesis: *Routes, Roots and Memory* — Yoruba visual culture as a living, traveling system of cultural memory
 
 My studio practice works across African wax print fabric, enameled copper,
 beads, pyrography, rug tufting, Yoruba language, poetry, and performance.
